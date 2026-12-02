@@ -276,6 +276,10 @@ scheduler_events = {
         "*/5 * * * *": [
             "mtl_tims.etims_integration.offline_queue.resend_queued_documents"
         ],
+        # Delete bench/site log files older than 2 days
+        "30 1 * * *": [
+            "mtl_tims.etims_integration.log_cleanup.clean_old_logs"
+        ],
     },
 }
 
